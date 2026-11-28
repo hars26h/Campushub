@@ -35,7 +35,7 @@ Ensure the following tools are installed on your environment before running the 
 ## Installation & Setup
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/Campushub.git
+   git clone https://github.com/hars26h/Campushub.git
    cd Campushub
    ```
 
