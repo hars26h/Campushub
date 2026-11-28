@@ -9,7 +9,7 @@ Campus Hub is a web-based student information and academic management system bui
 * Anamika
 
 ## Project Supervisor
-* [Faculty Supervisor Name]
+* Tejbahadur Sir  
 
 ## Features
 * **Role-Based Access Control:** Distinct workflows and interfaces for students, faculty members, and system administrators.
