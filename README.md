@@ -5,6 +5,7 @@ Campus Hub is a web-based student information and academic management system bui
 ## Project Members
 * Ankita Rawat
 * Divyanka Prasad
+* Divyanshu
 * Harsh Agrawal
 * Harsh Sachan
 
