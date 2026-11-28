@@ -3,7 +3,7 @@
 Campus Hub is a web-based student information and academic management system built for educational institutions to manage student grades, course evaluation, placement eligibility tracking, and academic record archival.
 
 ## Project Members
-* Anamika
+* Ankita Rawat
 * Divyanka Prasad
 * Harsh Agrawal
 * Harsh Sachan
