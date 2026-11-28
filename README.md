@@ -36,7 +36,7 @@ Ensure the following tools are installed on your environment before running the 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/your-username/Campushub.git
-   cd campushub
+   cd Campushub
    ```
 
 2. **Configure the database and environment:**
