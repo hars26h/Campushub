@@ -1,0 +1,14 @@
+# Sensitive environment & credentials
+config/config.php
+
+# Application logs
+logs/*.log
+logs/*.log.old
+
+# Uploaded documents
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Composer vendor packages
+vendor/
+composer.lock

@@ -1,0 +1,10 @@
+{
+    "name": "campushub/portal",
+    "description": "Campus Hub Student Information & Academic Portal - BTech PHP Project",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "phpmailer/phpmailer": "^6.8"
+    }
+}
